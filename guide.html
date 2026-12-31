@@ -1,0 +1,438 @@
+<!doctype html><html lang="ur"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Laptop &amp; PC Guide — Complete Knowledge</title>
+<style>*{box-sizing:border-box}body{margin:0;padding:0 14px 56px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#0f172a;color:#f8fafc;line-height:1.65}
+nav{position:sticky;top:0;z-index:10;background:#0f172a;padding:12px 0;border-bottom:1px solid #334155;display:flex;gap:10px;max-width:980px;margin:auto}
+nav a{flex:1;text-align:center;text-decoration:none;font-weight:700;padding:12px 6px;border-radius:12px;background:#1e293b;color:#cbd5e1;border:1px solid #334155}
+nav a.active{background:#22c55e;color:#052e16;border-color:#22c55e}
+header,main{max-width:980px;margin:auto}header{text-align:center;padding:22px 0 6px}h1{font-size:32px;margin:6px 0}header p{color:#cbd5e1}
+section{background:#1e293b;border:1px solid #334155;border-radius:18px;padding:20px;margin:18px 0}
+h2{margin:0 0 10px;font-size:24px;color:#93c5fd}h3{margin:18px 0 6px;font-size:18px;color:#86efac}p{color:#e2e8f0}
+.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0}table{border-collapse:collapse;min-width:640px;width:100%;font-size:14px}
+th,td{border:1px solid #334155;padding:8px 10px;text-align:left;vertical-align:top}th{background:#020617;color:#93c5fd}tr:nth-child(even) td{background:#16213a}
+.note{background:#422006;border:1px solid #92400e;color:#fde68a;border-radius:14px;padding:14px;margin:12px 0}
+.good{background:#052e16;border:1px solid #166534;color:#bbf7d0;border-radius:14px;padding:14px;margin:12px 0}
+ul{padding-left:20px;color:#e2e8f0}.toc a{color:#93c5fd;text-decoration:none}.toc li{margin:5px 0}
+#search{width:100%;padding:14px;border-radius:12px;border:1px solid #334155;background:#020617;color:#f8fafc;font-size:16px;margin:14px 0 2px}
+small{color:#94a3b8}</style></head><body>
+<nav><a href="index.html">Hardware Check Commands</a><a class="active" href="guide.html">Laptop &amp; PC Guide</a></nav>
+<header><h1>Laptop &amp; Computer Guide</h1>
+<p>Complete knowledge — brands, processors, generations, RAM, storage, graphics cards, prices aur buying guide.<br>
+<small>Guide date: 31 December 2026. Prices Pakistan market ki <b>estimated / approximate</b> prices hain — condition, warranty aur shop ke hisaab se farq parta hai.</small></p>
+<input id="search" type="search" placeholder="Search karo… masalan: Ryzen, DDR5, Quadro, battery" oninput="filterSections(this.value)">
+</header><main>
+
+<section class="toc"><h2>Contents — Is guide mein kya kya hai</h2><ul>
+<li><a href="#basics">1. Pehle ye basic cheezein samjho (glossary)</a></li>
+<li><a href="#brands">2. Brands aur un ki series / models</a></li>
+<li><a href="#intel">3. Intel processors aur generations</a></li>
+<li><a href="#amd">4. AMD Ryzen processors aur generations</a></li>
+<li><a href="#apple">5. Apple M1–M5 aur Qualcomm Snapdragon</a></li>
+<li><a href="#tiers">6. i3 / i5 / i7 / i9 aur Ryzen 3 / 5 / 7 / 9</a></li>
+<li><a href="#suffix">7. U, H, HQ, HX, K, F… suffix letters ka matlab</a></li>
+<li><a href="#ram">8. RAM — types, minimum, maximum, prices</a></li>
+<li><a href="#storage">9. Storage (ROM se farq), HDD, SSD, NVMe, prices</a></li>
+<li><a href="#graphics">10. Graphics cards — integrated vs dedicated</a></li>
+<li><a href="#gpuwork">11. Konsa graphics kis kaam ke liye</a></li>
+<li><a href="#performance">12. Performance par asar dalne wali baaki cheezein</a></li>
+<li><a href="#desktop">13. Laptop vs Desktop — same naam, alag power</a></li>
+<li><a href="#buying">14. Budget ke hisaab se buying guide (Pakistan)</a></li>
+<li><a href="#future">15. Aane wali nayi cheezein (future)</a></li>
+<li><a href="#sources">16. Sources aur disclaimer</a></li>
+</ul></section>
+
+<section id="basics"><h2>1. Pehle ye basic cheezein samjho</h2>
+<p>Ye section sab se pehle parho. Is ke baad poori guide asaan lagay gi.</p>
+<div class="tbl"><table><tr><th>Word</th><th>Simple matlab</th></tr>
+<tr><td><b>CPU / Processor</b></td><td>Laptop ka <b>dimagh</b>. Saari calculations aur kaam ye karta hai. Processor tez = laptop tez.</td></tr>
+<tr><td><b>Intel</b></td><td>Processor banane wali sab se mashhoor company. In ke processors: Core i3, i5, i7, i9, Core Ultra.</td></tr>
+<tr><td><b>AMD</b></td><td>Processor banane wali doosri bari company, Intel ki <b>competitor</b> (muqablay wali). In ke processors: <b>Ryzen 3, 5, 7, 9</b>. AMD graphics cards (Radeon) bhi banata hai.</td></tr>
+<tr><td><b>Apple M1 / M2 / M3 / M4 / M5</b></td><td>Apple company ke apne processors jo sirf MacBook / iMac mein aate hain. M1 pehla tha (2020), phir har saal naya: M2, M3, M4, aur ab M5. Number jitna bara, utna naya aur tez.</td></tr>
+<tr><td><b>NVIDIA</b></td><td>Graphics cards banane wali sab se bari company. In ke cards: <b>GeForce GTX / RTX</b> (gaming) aur <b>Quadro</b> (professional work).</td></tr>
+<tr><td><b>GPU / Graphics Card</b></td><td>Screen par tasveer, video aur game dikhane wala hissa. Video editing aur gaming mein is ka bara role hai.</td></tr>
+<tr><td><b>Integrated Graphics</b></td><td>Graphics jo processor ke <b>andar hi built-in</b> ho. Alag card nahi hota, RAM share karta hai. Masalan Intel HD 530, AMD Radeon (Vega), Iris Xe.</td></tr>
+<tr><td><b>Dedicated Graphics</b></td><td><b>Alag</b> graphics card jis ki apni memory (VRAM) hoti hai. Integrated se zyada powerful. Masalan GTX 1650, RTX 3050, Quadro P1000.</td></tr>
+<tr><td><b>VRAM</b></td><td>Graphics card ki apni memory. Dedicated card mein 2GB, 4GB, 6GB, 8GB ya zyada hoti hai. Zyada VRAM = heavy editing/gaming behtar.</td></tr>
+<tr><td><b>RAM</b></td><td>Laptop ki <b>temporary (aarzi) memory</b>. Jo apps khuli hain woh RAM mein rehti hain. RAM zyada = zyada apps ek saath smooth. Laptop band karo to RAM khaali ho jati hai.</td></tr>
+<tr><td><b>Storage / SSD / HDD</b></td><td>Jahan files, Windows aur software <b>hamesha ke liye</b> save hote hain. SSD tez hoti hai, HDD purani aur slow. (ROM alag cheez hai — section 9 mein samjhaya hai.)</td></tr>
+<tr><td><b>Core</b></td><td>Processor ke andar ka <b>worker (kaam karne wala)</b>. 6 cores = 6 workers ek saath kaam kar sakte hain.</td></tr>
+<tr><td><b>Thread</b></td><td>Ek core ek waqt mein kitne kaam sambhal sakta hai. 6 cores / 12 threads ka matlab: 6 workers, lekin 12 kaam ek saath handle ho sakte hain.</td></tr>
+<tr><td><b>Generation</b></td><td>Processor ka <b>model saal / nasal</b>. Har saal nayi generation aati hai jo purani se tez aur kam bijli khaati hai. Masalan i7 6th generation (2015) purana hai, i7 13th generation (2022) naya hai. <b>Sirf "i7" naam kaafi nahi, generation dekhna lazmi hai.</b></td></tr>
+<tr><td><b>Series</b></td><td>Ek hi khandan / line. Masalan HP ki EliteBook series (business laptops), Omen series (gaming laptops).</td></tr>
+<tr><td><b>GHz / Clock Speed</b></td><td>Processor ki speed naapne ki unit. Zyada GHz aam tor par tez, lekin sirf GHz dekh kar faisla nahi karna — cores aur generation bhi important hain.</td></tr>
+<tr><td><b>Cache</b></td><td>Processor ke andar ki bohat tez chhoti memory. Zyada cache = kaam smooth.</td></tr>
+<tr><td><b>TDP / Watt</b></td><td>Processor kitni bijli (power) use karta hai. Kam watt (15W) = battery zyada, performance kam. Zyada watt (45W+) = performance zyada, battery kam, heat zyada.</td></tr>
+<tr><td><b>nm (nanometer)</b></td><td>Processor ke andar ke hisso ka size. Chhota nm = nayi technology, kam bijli, zyada speed. Masalan 14nm purana, 5nm / 3nm naya.</td></tr>
+<tr><td><b>NPU / TOPS</b></td><td>NPU processor ka woh hissa hai jo AI kaam karta hai (background blur, AI features). TOPS us ki AI power naapne ki unit hai — zyada TOPS = zyada AI power.</td></tr>
+<tr><td><b>DDR</b></td><td>RAM ki generation ka naam: DDR3 purani, DDR4 aam, DDR5 nayi aur tez.</td></tr>
+<tr><td><b>NVMe / PCIe</b></td><td>NVMe sab se tez type ki SSD hai. PCIe woh raasta (connection) hai jis se SSD processor se jurti hai — Gen 3, Gen 4, Gen 5; generation jitni bari, speed utni zyada.</td></tr>
+<tr><td><b>Resolution</b></td><td>Screen ki safai / pixels ki tadaad. Full HD = 1920×1080. Is se kam (1366×768) purani aur dhundli lagti hai.</td></tr>
+<tr><td><b>Refresh Rate (Hz)</b></td><td>Screen ek second mein kitni dafa tasveer refresh karti hai. 60Hz aam hai, 120Hz/144Hz gaming mein zyada smooth lagta hai.</td></tr>
+<tr><td><b>BIOS / Firmware</b></td><td>Laptop ke andar ka chhota software jo laptop on hote hi sab se pehle chalta hai aur hardware ko jagata hai.</td></tr>
+</table></div>
+<div class="good"><b>Ek line mein:</b> Processor (CPU) dimagh hai, RAM kaam wali table hai (bari table = zyada kaam ek saath), SSD almari hai jahan cheezein save rehti hain, aur graphics card (GPU) screen par tasveer banata hai.</div>
+</section>
+
+<section id="brands"><h2>2. Brands aur un ki series / models</h2>
+<p>Duniya mein laptops ke <b>hazaaron models</b> hain — koi fixed "total models" number nahi hai, har saal naye models aate hain. Asal cheez <b>series</b> samajhna hai: har series ek khaas kaam ke liye hoti hai.</p>
+<div class="tbl"><table><tr><th>Brand</th><th>Series</th><th>Kis ke liye</th><th>Estimated price Pakistan (used–new)</th></tr>
+<tr><td rowspan="7"><b>HP</b></td><td>EliteBook</td><td>Premium business, mazboot body</td><td>Rs 45,000 – 350,000</td></tr>
+<tr><td>ProBook</td><td>Business, EliteBook se sasta</td><td>Rs 40,000 – 280,000</td></tr>
+<tr><td>Pavilion</td><td>Rozmarra / student</td><td>Rs 50,000 – 300,000</td></tr>
+<tr><td>Envy / Spectre</td><td>Premium patla design</td><td>Rs 90,000 – 450,000</td></tr>
+<tr><td>Victus</td><td>Budget gaming</td><td>Rs 130,000 – 350,000</td></tr>
+<tr><td>Omen</td><td>Premium gaming</td><td>Rs 180,000 – 700,000</td></tr>
+<tr><td>ZBook</td><td>Workstation (heavy professional work)</td><td>Rs 80,000 – 800,000</td></tr>
+<tr><td rowspan="6"><b>Dell</b></td><td>Latitude</td><td>Business, mazboot</td><td>Rs 35,000 – 320,000</td></tr>
+<tr><td>Inspiron</td><td>Rozmarra / student</td><td>Rs 45,000 – 300,000</td></tr>
+<tr><td>XPS</td><td>Premium patla, behtareen display</td><td>Rs 90,000 – 600,000</td></tr>
+<tr><td>Precision</td><td>Workstation (CAD, editing, 3D)</td><td>Rs 55,000 – 900,000</td></tr>
+<tr><td>G Series</td><td>Budget gaming</td><td>Rs 120,000 – 380,000</td></tr>
+<tr><td>Alienware</td><td>Premium gaming</td><td>Rs 220,000 – 1,000,000+</td></tr>
+<tr><td rowspan="5"><b>Lenovo</b></td><td>ThinkPad</td><td>Business, sab se mazboot keyboard</td><td>Rs 35,000 – 450,000</td></tr>
+<tr><td>IdeaPad</td><td>Rozmarra / student</td><td>Rs 45,000 – 320,000</td></tr>
+<tr><td>Yoga</td><td>Premium 2-in-1 (touch, fold)</td><td>Rs 90,000 – 500,000</td></tr>
+<tr><td>Legion</td><td>Gaming, cooling achi</td><td>Rs 150,000 – 800,000</td></tr>
+<tr><td>LOQ</td><td>Budget gaming</td><td>Rs 160,000 – 400,000</td></tr>
+<tr><td rowspan="5"><b>ASUS</b></td><td>VivoBook</td><td>Rozmarra / student</td><td>Rs 55,000 – 320,000</td></tr>
+<tr><td>ZenBook</td><td>Premium patla</td><td>Rs 110,000 – 550,000</td></tr>
+<tr><td>TUF</td><td>Budget gaming, mazboot</td><td>Rs 140,000 – 450,000</td></tr>
+<tr><td>ROG</td><td>Premium gaming</td><td>Rs 200,000 – 900,000</td></tr>
+<tr><td>ProArt</td><td>Creators (editing, design)</td><td>Rs 250,000 – 900,000</td></tr>
+<tr><td rowspan="4"><b>Acer</b></td><td>Aspire</td><td>Rozmarra / student</td><td>Rs 45,000 – 280,000</td></tr>
+<tr><td>Swift</td><td>Patla halka</td><td>Rs 90,000 – 400,000</td></tr>
+<tr><td>Nitro</td><td>Budget gaming</td><td>Rs 130,000 – 400,000</td></tr>
+<tr><td>Predator</td><td>Premium gaming</td><td>Rs 220,000 – 800,000</td></tr>
+<tr><td><b>MSI</b></td><td>GF / Katana, Stealth, Raider, Creator</td><td>Gaming aur creator</td><td>Rs 140,000 – 900,000</td></tr>
+<tr><td rowspan="3"><b>Apple</b></td><td>MacBook Air (M1–M4)</td><td>Patla, battery behtareen, study/office/editing</td><td>Rs 140,000 – 450,000</td></tr>
+<tr><td>MacBook Pro (M1–M5 Pro/Max)</td><td>Professional editing, development</td><td>Rs 250,000 – 1,200,000+</td></tr>
+<tr><td>iMac / Mac mini / Mac Studio / Mac Pro</td><td>Desktop computers</td><td>Rs 180,000 – 1,500,000+</td></tr>
+<tr><td><b>Microsoft</b></td><td>Surface Laptop / Surface Pro</td><td>Premium patla, touch</td><td>Rs 120,000 – 600,000</td></tr>
+<tr><td><b>Samsung</b></td><td>Galaxy Book</td><td>Patla premium</td><td>Rs 130,000 – 500,000</td></tr>
+<tr><td><b>LG</b></td><td>gram</td><td>Sab se halka laptop</td><td>Rs 150,000 – 550,000</td></tr>
+<tr><td><b>Razer</b></td><td>Blade</td><td>Premium gaming patla</td><td>Rs 280,000 – 1,000,000+</td></tr>
+<tr><td><b>Gigabyte / Aorus</b></td><td>G5, Aorus series</td><td>Gaming / creator</td><td>Rs 160,000 – 800,000</td></tr>
+<tr><td><b>Huawei / Honor</b></td><td>MateBook / MagicBook</td><td>Patla, achi screen</td><td>Rs 80,000 – 400,000</td></tr>
+<tr><td><b>Xiaomi / Redmi</b></td><td>RedmiBook, Xiaomi Book</td><td>Budget value</td><td>Rs 60,000 – 300,000</td></tr>
+<tr><td><b>Infinix / Tecno</b></td><td>InBook series</td><td>Sasta budget</td><td>Rs 55,000 – 180,000</td></tr>
+</table></div>
+<div class="note"><b>Yaad rakho:</b> Brand se zyada important <b>series + processor generation + RAM + SSD</b> hai. Ek acha EliteBook/ThinkPad/Latitude used laptop aksar naye saste laptop se behtar hota hai.</div>
+</section>
+
+<section id="intel"><h2>3. Intel processors aur generations</h2>
+<p><b>Intel</b> processor banane wali company hai. Purane zamane mein in ke processors <b>Pentium</b> (1993), <b>Celeron</b> (sasta version, 1998), <b>Atom</b> (bohat halke laptops, 2008) aur <b>Core 2 Duo</b> (2006) thay. 2010 se <b>Core i3 / i5 / i7</b> aaye, baad mein i9 bhi. Har saal nayi <b>generation</b> (nasal) aati hai.</p>
+<div class="tbl"><table><tr><th>Generation</th><th>Saal</th><th>Codename</th><th>Pichli se kya behtar hua</th><th>Aaj kis kaam ke liye</th></tr>
+<tr><td>1st</td><td>2010</td><td>Nehalem / Westmere</td><td>Core i series ki shuruaat</td><td>Bohat purana, avoid</td></tr>
+<tr><td>2nd</td><td>2011</td><td>Sandy Bridge</td><td>Bohat bara speed jump (approx 20%+)</td><td>Bohat purana</td></tr>
+<tr><td>3rd</td><td>2012</td><td>Ivy Bridge</td><td>22nm, kam bijli, behtar graphics</td><td>Bohat purana</td></tr>
+<tr><td>4th</td><td>2013</td><td>Haswell</td><td>Battery life behtar</td><td>Sirf bohat sasta basic</td></tr>
+<tr><td>5th</td><td>2015</td><td>Broadwell</td><td>14nm, patlay laptops</td><td>Basic</td></tr>
+<tr><td>6th</td><td>2015</td><td>Skylake</td><td>DDR4 RAM support, HD 530 graphics</td><td>Basic / halka kaam</td></tr>
+<tr><td>7th</td><td>2016</td><td>Kaby Lake</td><td>4K video support behtar</td><td>Basic / halka kaam</td></tr>
+<tr><td>8th</td><td>2017</td><td>Coffee Lake</td><td><b>Bara jump:</b> laptop i5/i7 2 cores se 4 cores</td><td>Study, office, halki editing</td></tr>
+<tr><td>9th</td><td>2019</td><td>Coffee Lake Refresh</td><td>Desktop i9 8 cores</td><td>Office, gaming (desktop)</td></tr>
+<tr><td>10th</td><td>2019–20</td><td>Ice Lake / Comet Lake</td><td>Iris Plus graphics, Wi-Fi 6</td><td>Office, halki editing</td></tr>
+<tr><td>11th</td><td>2020–21</td><td>Tiger Lake / Rocket Lake</td><td><b>Iris Xe graphics</b> — integrated graphics bohat behtar</td><td>Design, halki editing</td></tr>
+<tr><td>12th</td><td>2021–22</td><td>Alder Lake</td><td><b>Bara jump:</b> P-cores (power) + E-cores (battery), DDR5 support</td><td>Har kaam, gaming, editing</td></tr>
+<tr><td>13th</td><td>2022–23</td><td>Raptor Lake</td><td>Zyada cores, zyada speed</td><td>Heavy kaam</td></tr>
+<tr><td>14th</td><td>2023</td><td>Raptor Lake Refresh</td><td>Thori speed zyada (approx 5%)</td><td>Heavy kaam</td></tr>
+<tr><td><b>Core Ultra Series 1</b></td><td>Dec 2023</td><td>Meteor Lake</td><td>Naya naam "Core Ultra", NPU (AI hissa) pehli dafa, battery behtar</td><td>Modern patla laptop, AI features</td></tr>
+<tr><td><b>Core Ultra Series 2</b></td><td>2024–25</td><td>Lunar Lake / Arrow Lake</td><td>Battery bohat behtar (Lunar Lake), desktop Arrow Lake</td><td>Premium patla / desktop</td></tr>
+<tr><td><b>Core Ultra Series 3</b></td><td>Jan 2026</td><td>Panther Lake (Intel 18A)</td><td>Nayi 18A technology, top model X9 388H 16 cores, Arc B390 graphics, 50 TOPS NPU</td><td>Sab se naya premium laptop</td></tr>
+</table></div>
+<div class="note"><b>Seller trap:</b> "i7 hai" sun kar khush na ho. <b>i7 6th generation (2015, 2–4 cores) ek naye i5 12th generation se slow hai.</b> Hamesha poora naam poochho, masalan i7-8850H ya i5-1235U — pehle numbers generation batate hain.</div>
+<p><b>Xeon</b> Intel ke server/workstation processors hain (Precision, ZBook, ThinkPad P series mein milte hain) — mazboot, ECC RAM (error-correct karne wali RAM) support karte hain.</p>
+</section>
+
+<section id="amd"><h2>4. AMD Ryzen processors aur generations</h2>
+<p><b>AMD</b> Intel ki competitor company hai. Purane processors: <b>Athlon</b> (1999) aur <b>Phenom</b> (2007) — ye Intel se peeche reh gaye thay. 2017 mein AMD ne <b>Ryzen</b> launch kiya aur muqabla barabar ho gaya. Aaj Ryzen laptops mein bohat achi value dete hain.</p>
+<div class="tbl"><table><tr><th>Ryzen generation</th><th>Saal</th><th>Architecture (design)</th><th>Kya behtar hua</th><th>Kis ke liye</th></tr>
+<tr><td>Ryzen 1000 (desktop)</td><td>2017</td><td>Zen</td><td>AMD ki wapsi, zyada cores sasti price mein</td><td>Purana desktop</td></tr>
+<tr><td>Ryzen 2000</td><td>2018</td><td>Zen+</td><td>Thori speed zyada</td><td>Purana</td></tr>
+<tr><td>Ryzen 3000</td><td>2019</td><td>Zen 2</td><td>7nm, bara jump</td><td>Desktop / laptop basic+</td></tr>
+<tr><td>Ryzen 4000 (laptop)</td><td>2020</td><td>Zen 2</td><td>Laptop mein 6–8 cores, battery achi</td><td>Used laptop acha option</td></tr>
+<tr><td>Ryzen 5000</td><td>2020–21</td><td>Zen 3</td><td>Approx 15–20% tez, gaming behtar</td><td>Har kaam, best value used</td></tr>
+<tr><td>Ryzen 6000 (laptop)</td><td>2022</td><td>Zen 3+</td><td>Battery aur graphics behtar (RDNA2)</td><td>Modern patla laptop</td></tr>
+<tr><td>Ryzen 7000</td><td>2022–23</td><td>Zen 4</td><td>DDR5, PCIe 5.0, bara jump</td><td>Gaming, editing</td></tr>
+<tr><td>Ryzen 8000 (laptop)</td><td>2024</td><td>Zen 4</td><td>NPU (AI hissa) add hua</td><td>AI features wala laptop</td></tr>
+<tr><td>Ryzen 9000 (desktop)</td><td>2024</td><td>Zen 5</td><td>Approx 10–15% tez</td><td>Desktop heavy kaam</td></tr>
+<tr><td><b>Ryzen AI 300</b> (laptop)</td><td>2024</td><td>Zen 5</td><td>Radeon 890M graphics, 50 TOPS NPU</td><td>Premium patla, halki gaming bina card ke</td></tr>
+<tr><td><b>Ryzen AI Max</b></td><td>2025</td><td>Zen 5</td><td>Bohat powerful integrated graphics (8060S), local AI</td><td>Creator / AI laptop</td></tr>
+<tr><td><b>Ryzen AI 400</b></td><td>Jan 2026</td><td>Zen 5 (Gorgon Point)</td><td>Top model HX 475, 12 cores, Radeon 890M, 60 TOPS NPU</td><td>Sab se naya premium laptop</td></tr>
+</table></div>
+<div class="note"><b>Ryzen laptop naming trap:</b> Har Ryzen 5000 Zen 3 nahi hota — <b>5500U Zen 2 hai, 5600U Zen 3 hai</b> (5600U tez hai). Ryzen 7000 laptop series mein bhi purane aur naye design mix hain: naam ka <b>teesra digit</b> architecture batata hai (masalan 7<b>5</b>30U = Zen 3, 7<b>8</b>40U = Zen 4). Khareedne se pehle exact model check karo.</div>
+<p><b>Threadripper</b> AMD ke sab se powerful desktop/workstation processors hain (32–96 cores) — sirf heavy 3D rendering aur professional kaam ke liye, price bhi bohat zyada.</p>
+</section>
+
+<section id="apple"><h2>5. Apple M1–M5 aur Qualcomm Snapdragon</h2>
+<div class="tbl"><table><tr><th>Chip</th><th>Saal</th><th>Khaas baat</th></tr>
+<tr><td>Apple M1</td><td>2020</td><td>Apple ka pehla apna processor. Battery aur speed mein revolution.</td></tr>
+<tr><td>Apple M2</td><td>2022</td><td>M1 se approx 15–20% tez.</td></tr>
+<tr><td>Apple M3</td><td>2023</td><td>3nm technology, graphics behtar.</td></tr>
+<tr><td>Apple M4</td><td>2024</td><td>AI (Neural Engine) tez, iPad Pro aur MacBook mein.</td></tr>
+<tr><td>Apple M5</td><td>2025</td><td>Sab se naya, AI aur graphics aur tez. Pro/Max versions heavy kaam ke liye.</td></tr>
+<tr><td>Qualcomm Snapdragon X Elite / X Plus</td><td>2024</td><td>Windows laptops ke liye phone-wali technology (ARM). Battery bohat zyada, lekin kuch purane software slow chal sakte hain.</td></tr>
+</table></div>
+<p>Apple chips mein RAM processor ke saath jurri hoti hai (<b>unified memory</b>) — baad mein RAM barha nahi sakte, is liye khareedte waqt hi 16GB ya zyada lo. M1/M2/M3/M4/M5 ke <b>Pro, Max, Ultra</b> versions zyada cores aur zyada graphics ke saath aate hain.</p>
+</section>
+
+<section id="tiers"><h2>6. i3 / i5 / i7 / i9 aur Ryzen 3 / 5 / 7 / 9</h2>
+<div class="tbl"><table><tr><th>Tier (darja)</th><th>Intel</th><th>AMD</th><th>Kis ke liye</th></tr>
+<tr><td>Basic</td><td>Celeron / Pentium / Core i3</td><td>Athlon / Ryzen 3</td><td>Study, browsing, documents</td></tr>
+<tr><td>Medium (best value)</td><td>Core i5 / Core Ultra 5</td><td>Ryzen 5</td><td>Office, coding, CapCut, halki editing — zyada tar logo ke liye kaafi</td></tr>
+<tr><td>Powerful</td><td>Core i7 / Core Ultra 7</td><td>Ryzen 7</td><td>Video editing, gaming, heavy multitasking</td></tr>
+<tr><td>Sab se powerful</td><td>Core i9 / Core Ultra 9</td><td>Ryzen 9</td><td>Heavy editing, 3D, professional kaam — heat aur price zyada</td></tr>
+<tr><td>Workstation / Server</td><td>Xeon</td><td>Threadripper / EPYC</td><td>CAD, rendering, server — aam user ke liye nahi</td></tr>
+</table></div>
+<div class="good"><b>Golden rule:</b> Nayi generation ka i5/Ryzen 5, purani generation ke i7/Ryzen 7 se tez ho sakta hai. Hamesha <b>generation + cores</b> dekho, sirf i7 naam nahi.</div>
+</section>
+
+<section id="suffix"><h2>7. Suffix letters ka matlab (U, H, HQ, HX, K, F…)</h2>
+<p>Processor ke naam ke aakhir mein jo letter hota hai, woh batata hai ke ye kis type ke laptop/desktop ke liye hai aur kitni bijli (watt) use karega.</p>
+<h3>Intel suffixes</h3>
+<div class="tbl"><table><tr><th>Letter</th><th>Matlab</th><th>Typical watt</th><th>Kis ke liye</th></tr>
+<tr><td><b>U</b></td><td>Ultra-low power — battery zyada</td><td>15W</td><td>Patla laptop, study, office, coding</td></tr>
+<tr><td><b>Y</b></td><td>Sab se kam power</td><td>5–9W</td><td>Bohat patla, sirf basic kaam</td></tr>
+<tr><td><b>P</b></td><td>Performance patla laptop (12th gen+)</td><td>28W</td><td>Patla lekin tez laptop</td></tr>
+<tr><td><b>H</b></td><td>High performance laptop</td><td>45W</td><td>Gaming, editing laptop</td></tr>
+<tr><td><b>HQ</b></td><td>H + Quad-core (purana naam, 7th gen tak)</td><td>45W</td><td>Purane gaming/workstation laptop</td></tr>
+<tr><td><b>HK</b></td><td>H + overclock (speed barha sakte ho)</td><td>45W+</td><td>Gaming laptop</td></tr>
+<tr><td><b>HF</b></td><td>H lekin integrated graphics nahi</td><td>45W</td><td>Gaming laptop (alag card lazmi)</td></tr>
+<tr><td><b>HX</b></td><td>Desktop jaisi power laptop mein</td><td>55W+</td><td>Sab se powerful gaming/workstation laptop</td></tr>
+<tr><td><b>G1/G4/G7</b></td><td>Graphics ki taqat ka level (10th–11th gen)</td><td>15–28W</td><td>G7 sab se behtar graphics</td></tr>
+<tr><td><b>K</b> (desktop)</td><td>Overclock kar sakte ho</td><td>125W</td><td>Gaming desktop</td></tr>
+<tr><td><b>KF</b> (desktop)</td><td>K lekin integrated graphics nahi</td><td>125W</td><td>Gaming desktop (card lazmi)</td></tr>
+<tr><td><b>F</b> (desktop)</td><td>Integrated graphics nahi</td><td>65W</td><td>Desktop (card lazmi)</td></tr>
+<tr><td><b>T</b> (desktop)</td><td>Kam power desktop</td><td>35W</td><td>Office chhota PC</td></tr>
+<tr><td><b>S / X / E</b></td><td>Special / extreme / embedded models</td><td>Alag alag</td><td>Khaas machines</td></tr>
+</table></div>
+<h3>AMD suffixes</h3>
+<div class="tbl"><table><tr><th>Letter</th><th>Matlab</th><th>Typical watt</th><th>Kis ke liye</th></tr>
+<tr><td><b>U</b></td><td>Kam power, battery zyada</td><td>15–28W</td><td>Patla laptop, rozmarra kaam</td></tr>
+<tr><td><b>HS</b></td><td>Powerful lekin patla</td><td>35W</td><td>Patla gaming/creator laptop</td></tr>
+<tr><td><b>H</b></td><td>High performance laptop</td><td>45W</td><td>Gaming, editing</td></tr>
+<tr><td><b>HX</b></td><td>Sab se powerful laptop</td><td>55W+</td><td>Flagship gaming</td></tr>
+<tr><td><b>X</b> (desktop)</td><td>Zyada speed wala desktop</td><td>65–170W</td><td>Gaming desktop</td></tr>
+<tr><td><b>G</b> (desktop)</td><td>Graphics built-in desktop</td><td>65W</td><td>Bina card ke desktop</td></tr>
+<tr><td><b>GE</b> (desktop)</td><td>G ka kam-power version</td><td>35W</td><td>Chhota PC</td></tr>
+<tr><td><b>F</b></td><td>Integrated graphics nahi</td><td>Alag alag</td><td>Card lazmi</td></tr>
+<tr><td><b>X3D</b></td><td>Extra cache — gaming mein sab se tez</td><td>65–170W</td><td>Gaming desktop</td></tr>
+<tr><td><b>PRO</b></td><td>Business security features wala</td><td>15–45W</td><td>EliteBook / ThinkPad type business laptop</td></tr>
+</table></div>
+<p><b>Baaki important words:</b> <b>Base clock</b> = normal speed, <b>boost clock</b> = zyada kaam par kuch dair ki zyada speed. <b>IPC</b> = ek hi speed par processor kitna kaam karta hai — nayi generation ka IPC zyada hota hai, is liye wohi GHz par bhi naya processor tez hai. <b>Cache</b> processor ki andar wali tez memory hai.</p>
+</section>
+
+<section id="ram"><h2>8. RAM — types, minimum, maximum, prices</h2>
+<p><b>RAM</b> laptop ki temporary memory hai — khuli hui apps yahan rehti hain. RAM kam ho to laptop slow ho jata hai, chahe processor kitna hi tez ho.</p>
+<div class="tbl"><table><tr><th>RAM type</th><th>Saal</th><th>Speed</th><th>Voltage</th><th>Kahan milti hai</th></tr>
+<tr><td>SDRAM</td><td>1993</td><td>66–133 MHz</td><td>3.3V</td><td>Bohat purane PC</td></tr>
+<tr><td>DDR1</td><td>2000</td><td>200–400 MT/s</td><td>2.5V</td><td>Purane PC</td></tr>
+<tr><td>DDR2</td><td>2003</td><td>400–1066 MT/s</td><td>1.8V</td><td>Purane laptop/PC</td></tr>
+<tr><td>DDR3</td><td>2007</td><td>800–2133 MT/s</td><td>1.5V</td><td>2010s ke laptop/PC</td></tr>
+<tr><td>DDR4</td><td>2014</td><td>2133–3600 MT/s</td><td>1.2V</td><td>Aaj bhi aam hai, sasti</td></tr>
+<tr><td><b>DDR5</b></td><td>2020</td><td>4800–8000+ MT/s</td><td>1.1V</td><td>Naye laptop/desktop — sab se tez</td></tr>
+<tr><td>LPDDR3 / LPDDR4 / LPDDR4X</td><td>2013–2017</td><td>1600–4266 MT/s</td><td>Kam</td><td>Patlay laptops, soldered (chipki hui, change nahi hoti)</td></tr>
+<tr><td>LPDDR5 / LPDDR5X</td><td>2019–2021</td><td>5500–8533 MT/s</td><td>Kam</td><td>Naye patlay premium laptops</td></tr>
+<tr><td>LPDDR6</td><td>Standard Jul 2025</td><td>10667+ MT/s expected</td><td>Kam</td><td>Aane walay laptops mein</td></tr>
+</table></div>
+<h3>RAM ki shaklein (form factor)</h3>
+<ul>
+<li><b>DIMM</b> — desktop PC ki lambi RAM stick.</li>
+<li><b>SO-DIMM</b> — laptop ki chhoti RAM stick, change/upgrade ho sakti hai.</li>
+<li><b>Soldered</b> — motherboard par chipki hui, upgrade nahi hoti (patlay laptops, MacBook). Khareedte waqt hi zyada lo.</li>
+<li><b>CAMM2</b> — naya patla design jo kuch naye laptops mein aa raha hai, upgrade mumkin hai.</li>
+<li><b>Single channel vs Dual channel:</b> Ek 16GB stick (single) se do 8GB sticks (dual channel) tez hoti hain — khaas tor par integrated graphics ke liye dual channel bohat important hai.</li>
+<li><b>ECC RAM</b> — ghalti khud theek karne wali RAM, server/workstation ke liye.</li>
+</ul>
+<h3>Kitni RAM chahiye?</h3>
+<div class="tbl"><table><tr><th>RAM</th><th>Kis ke liye</th></tr>
+<tr><td>4GB</td><td>Sirf bohat basic — aaj kal avoid karo</td></tr>
+<tr><td>8GB</td><td>Minimum practical: study, office, browsing</td></tr>
+<tr><td><b>16GB</b></td><td><b>Recommended:</b> coding, CapCut, Photoshop, multitasking</td></tr>
+<tr><td>32GB</td><td>Heavy video editing, After Effects, gaming + streaming</td></tr>
+<tr><td>64GB+</td><td>Professional 3D, rendering, virtual machines</td></tr>
+</table></div>
+<p><b>Maximum:</b> Aam laptop 32–64GB tak, workstation laptop 128GB tak, desktop 128–256GB tak, server is se bhi zyada. Har model ki limit alag hoti hai — khareedne se pehle check karo.</p>
+<h3>Estimated prices Pakistan (nayi RAM)</h3>
+<div class="tbl"><table><tr><th>RAM</th><th>Estimated price</th></tr>
+<tr><td>8GB DDR4 laptop (SO-DIMM)</td><td>Rs 4,500 – 7,000</td></tr>
+<tr><td>16GB DDR4 laptop</td><td>Rs 9,000 – 14,000</td></tr>
+<tr><td>16GB DDR5 laptop</td><td>Rs 13,000 – 20,000</td></tr>
+<tr><td>32GB DDR5 laptop (2×16)</td><td>Rs 26,000 – 40,000</td></tr>
+<tr><td>16GB DDR4 desktop</td><td>Rs 8,000 – 13,000</td></tr>
+<tr><td>16GB DDR5 desktop</td><td>Rs 12,000 – 19,000</td></tr>
+<tr><td>32GB DDR5 desktop (2×16)</td><td>Rs 24,000 – 38,000</td></tr>
+</table></div>
+</section>
+
+<section id="storage"><h2>9. Storage — ROM se farq, HDD, SSD, NVMe</h2>
+<div class="note"><b>ROM kya hai?</b> ROM laptop ke andar ki chhoti chip hai jis mein <b>BIOS/firmware</b> hota hai — woh software jo laptop on hote hi hardware ko jagata hai. Tumhari files ROM mein save nahi hotin. Files <b>storage</b> (SSD/HDD) mein save hoti hain. Seller jab "256GB ROM" kehta hai, us ka matlab asal mein <b>256GB storage</b> hota hai.</div>
+<div class="tbl"><table><tr><th>Storage type</th><th>Saal</th><th>Speed (approx)</th><th>Khaas baat</th></tr>
+<tr><td>HDD (hard disk)</td><td>1956, laptop mein 1990s</td><td>80–160 MB/s</td><td>Ghoomti hui disk, slow, sasti, zyada capacity. 5400 RPM laptop, 7200 RPM desktop.</td></tr>
+<tr><td>SSHD</td><td>2010s</td><td>HDD se thori tez</td><td>HDD + chhoti SSD cache — ab aam nahi.</td></tr>
+<tr><td>eMMC</td><td>2010s</td><td>150–300 MB/s</td><td>Saste laptops/tablets ki chipki hui storage, upgrade nahi hoti.</td></tr>
+<tr><td>SATA SSD</td><td>2009+</td><td>500–550 MB/s</td><td>HDD se approx 4–5 guna tez. Purane laptop ko naya jaisa kar deti hai.</td></tr>
+<tr><td>M.2 SATA SSD</td><td>2014+</td><td>500–550 MB/s</td><td>Chhoti stick shape, lekin speed SATA wali hi.</td></tr>
+<tr><td><b>NVMe PCIe Gen 3</b></td><td>2015+</td><td>2,000–3,500 MB/s</td><td>SATA SSD se approx 5 guna tez.</td></tr>
+<tr><td><b>NVMe PCIe Gen 4</b></td><td>2019+</td><td>5,000–7,500 MB/s</td><td>Aaj ke naye laptops mein aam.</td></tr>
+<tr><td><b>NVMe PCIe Gen 5</b></td><td>2023+</td><td>10,000–14,000 MB/s</td><td>Sab se tez, garam zyada hoti hai, mehngi.</td></tr>
+<tr><td>Optical (CD/DVD)</td><td>1980s–2000s</td><td>Bohat slow</td><td>Ab laptops mein nahi aati.</td></tr>
+<tr><td>USB / SD card</td><td>—</td><td>20–1,000 MB/s</td><td>Files le jane ke liye, main storage nahi.</td></tr>
+</table></div>
+<p><b>Capacity:</b> Minimum practical aaj <b>256GB SSD</b>, recommended <b>512GB</b>, video editing ke liye <b>1TB+</b>. SSD ki umar <b>TBW</b> (total kitna data likha ja sakta hai) se naapi jati hai — used laptop mein SSD health "Healthy" aur percentage check karo.</p>
+<h3>Estimated prices Pakistan (nayi SSD)</h3>
+<div class="tbl"><table><tr><th>Storage</th><th>Estimated price</th></tr>
+<tr><td>256GB SATA SSD</td><td>Rs 5,500 – 8,500</td></tr>
+<tr><td>512GB SATA SSD</td><td>Rs 10,000 – 15,000</td></tr>
+<tr><td>256GB NVMe SSD</td><td>Rs 6,500 – 10,000</td></tr>
+<tr><td>512GB NVMe SSD</td><td>Rs 11,000 – 17,000</td></tr>
+<tr><td>1TB NVMe Gen 4 SSD</td><td>Rs 20,000 – 32,000</td></tr>
+<tr><td>2TB NVMe SSD</td><td>Rs 38,000 – 60,000</td></tr>
+<tr><td>1TB HDD (desktop)</td><td>Rs 9,000 – 14,000</td></tr>
+</table></div>
+</section>
+
+<section id="graphics"><h2>10. Graphics cards — integrated vs dedicated</h2>
+<div class="tbl"><table><tr><th>Type</th><th>Kya hai</th><th>Faida</th><th>Nuqsan</th></tr>
+<tr><td><b>Integrated</b></td><td>Processor ke andar built-in graphics, RAM share karta hai</td><td>Battery zyada, sasta, kam heat</td><td>Heavy editing/gaming slow</td></tr>
+<tr><td><b>Dedicated</b></td><td>Alag graphics card, apni VRAM</td><td>Editing, gaming, 3D tez</td><td>Battery kam, heat zyada, mehnga</td></tr>
+<tr><td><b>eGPU</b></td><td>Bahar se Thunderbolt cable se jurne wala graphics box</td><td>Patlay laptop ko desk par power</td><td>Mehnga, le kar nahi ja sakte</td></tr>
+<tr><td><b>Unified (Apple)</b></td><td>Apple chip mein CPU+GPU+RAM ek saath</td><td>Bohat tez aur battery achi</td><td>Upgrade nahi hota</td></tr>
+</table></div>
+<h3>Graphics banane wali companies</h3>
+<div class="tbl"><table><tr><th>Company</th><th>Cards</th><th>Kis ke liye</th></tr>
+<tr><td><b>NVIDIA</b></td><td>GeForce GTX / RTX</td><td>Gaming + editing — sab se mashhoor</td></tr>
+<tr><td><b>NVIDIA</b></td><td>Quadro / RTX A-series</td><td>Workstation: CAD, 3D, professional software</td></tr>
+<tr><td><b>AMD</b></td><td>Radeon RX / Radeon Pro</td><td>Gaming / workstation, value achi</td></tr>
+<tr><td><b>Intel</b></td><td>HD / UHD / Iris Xe (integrated), Arc (dedicated)</td><td>Rozmarra kaam; Arc gaming mein naya hai</td></tr>
+<tr><td><b>Apple</b></td><td>M-series GPU</td><td>MacBook editing/design</td></tr>
+</table></div>
+<h3>NVIDIA generations</h3>
+<div class="tbl"><table><tr><th>Generation</th><th>Saal</th><th>Cards</th><th>Khaas baat</th></tr>
+<tr><td>Pascal</td><td>2016</td><td>GTX 1050, 1060, 1070, 1080; Quadro P1000/P2000</td><td>Apne time ke best, ab purane</td></tr>
+<tr><td>Turing</td><td>2018</td><td>RTX 2060–2080, GTX 1650/1660</td><td>Ray tracing (roshni ka asal jaisa effect) shuru</td></tr>
+<tr><td>Ampere</td><td>2020</td><td>RTX 3050, 3060, 3070, 3080, 3090</td><td>DLSS (AI se FPS barhana) mashhoor hua</td></tr>
+<tr><td>Ada Lovelace</td><td>2022</td><td>RTX 4050, 4060, 4070, 4080, 4090</td><td>Battery efficiency behtar, DLSS 3</td></tr>
+<tr><td><b>Blackwell</b></td><td>2025</td><td>RTX 5050 (8GB), 5060 (8GB), 5070 (8/12GB), 5070 Ti (12GB), 5080 (16GB), 5090 (24GB) — laptop</td><td>GDDR7 VRAM, DLSS 4, sab se naye</td></tr>
+</table></div>
+<h3>AMD Radeon generations</h3>
+<div class="tbl"><table><tr><th>Generation</th><th>Saal</th><th>Cards</th></tr>
+<tr><td>RDNA 1</td><td>2019</td><td>RX 5500, 5600, 5700</td></tr>
+<tr><td>RDNA 2</td><td>2020</td><td>RX 6600, 6700, 6800, 6900</td></tr>
+<tr><td>RDNA 3</td><td>2022</td><td>RX 7600, 7700, 7800, 7900</td></tr>
+<tr><td>RDNA 4</td><td>2025</td><td>RX 9060, 9070</td></tr>
+</table></div>
+<p><b>VRAM types:</b> GDDR5 (purani) → GDDR6 → GDDR6X → <b>GDDR7</b> (sab se nayi, RTX 50 series). <b>CUDA cores</b> NVIDIA card ke workers hain — zyada cores, zyada power. <b>TGP / power limit:</b> ek hi naam ka card (masalan RTX 4060) ek laptop mein 75W aur doosre mein 140W ho sakta hai — zyada watt wala tez hoga. <b>DLSS</b> (NVIDIA) aur <b>FSR</b> (AMD) AI/technology se game ki FPS barhate hain.</p>
+<div class="note"><b>Seller trap:</b> "4GB graphics card" sun kar foran na mano. Intel HD 530 jaisi integrated graphics RAM share karti hai — woh <b>dedicated 4GB nahi</b> hai. Task Manager mein graphics ka naam aur "Dedicated GPU memory" check karo.</div>
+</section>
+
+<section id="gpuwork"><h2>11. Konsa graphics kis kaam ke liye</h2>
+<div class="tbl"><table><tr><th>Graphics</th><th>VRAM</th><th>Kis kaam ke liye</th><th>Estimated poora laptop (used, Pakistan)</th></tr>
+<tr><td>Intel HD 530 / UHD 620</td><td>Shared</td><td>Study, browsing, halki Photoshop</td><td>Rs 40,000 – 70,000</td></tr>
+<tr><td>AMD Vega 7 / Radeon 680M–890M</td><td>Shared</td><td>Coding, CapCut, halki Premiere, halki gaming</td><td>Rs 55,000 – 220,000</td></tr>
+<tr><td>Intel Iris Xe / Arc integrated</td><td>Shared</td><td>Design, halki editing</td><td>Rs 75,000 – 250,000</td></tr>
+<tr><td>Quadro M1000M / P1000</td><td>2–4GB</td><td>Halki CAD, purani editing</td><td>Rs 55,000 – 95,000</td></tr>
+<tr><td>Quadro M1200 / M2000M</td><td>4GB</td><td>Editing, CAD, halki 3D</td><td>Rs 58,000 – 100,000</td></tr>
+<tr><td>GTX 1050 Ti / 1650</td><td>4GB</td><td>1080p gaming, Premiere</td><td>Rs 85,000 – 150,000</td></tr>
+<tr><td>RTX 2050 / 3050</td><td>4–6GB</td><td>Gaming, editing, DLSS</td><td>Rs 130,000 – 220,000</td></tr>
+<tr><td>RTX 3060 / 4050</td><td>6GB</td><td>Strong gaming, editing, Blender, halka local AI</td><td>Rs 180,000 – 340,000</td></tr>
+<tr><td>RTX 4060 / 5060</td><td>8GB</td><td>Professional editing, 3D, local AI</td><td>Rs 260,000 – 450,000</td></tr>
+<tr><td>RTX 4070 / 5070 Ti</td><td>8–12GB</td><td>Heavy editing, 3D, gaming</td><td>Rs 350,000 – 650,000</td></tr>
+<tr><td>RTX 4080 / 4090 / 5080 / 5090</td><td>12–24GB</td><td>Flagship gaming, heavy AI, rendering</td><td>Rs 550,000 – 1,500,000+</td></tr>
+</table></div>
+<h3>Desktop graphics card prices (sirf card, estimated Pakistan)</h3>
+<div class="tbl"><table><tr><th>Desktop card</th><th>Estimated price</th></tr>
+<tr><td>GTX 1650 (used)</td><td>Rs 28,000 – 40,000</td></tr>
+<tr><td>RTX 3050 6GB</td><td>Rs 55,000 – 75,000</td></tr>
+<tr><td>RTX 4060 8GB</td><td>Rs 95,000 – 130,000</td></tr>
+<tr><td>RTX 5060 8GB</td><td>Rs 110,000 – 150,000</td></tr>
+<tr><td>RTX 5070 12GB</td><td>Rs 175,000 – 240,000</td></tr>
+<tr><td>RX 9060 XT 16GB</td><td>Rs 115,000 – 155,000</td></tr>
+</table></div>
+<p><b>Kaam ke hisaab se:</b> Photoshop/thumbnails ke liye integrated kaafi hai. CapCut ke liye Vega/Iris Xe theek, dedicated behtar. Premiere Pro 1080p ke liye GTX 1650 / RTX 3050 best. After Effects ko RAM zyada chahiye. Blender/3D aur local AI (Stable Diffusion) ke liye RTX 3060 6GB minimum, RTX 4060 8GB ya zyada behtar — AI mein <b>VRAM sab se important</b> hai.</p>
+</section>
+
+<section id="performance"><h2>12. Performance par asar dalne wali baaki cheezein</h2>
+<div class="tbl"><table><tr><th>Cheez</th><th>Asar</th></tr>
+<tr><td><b>Cooling / heat</b></td><td>Laptop garam ho to processor khud slow ho jata hai — isay <b>thermal throttling</b> kehte hain. Achi cooling = zyada dair tez performance.</td></tr>
+<tr><td><b>SSD vs HDD</b></td><td>Sab se bara farq. HDD wala laptop slow lagega chahe processor acha ho. SSD lazmi hai.</td></tr>
+<tr><td><b>Dual channel RAM</b></td><td>Do sticks (2×8GB) ek stick (1×16GB) se tez, khaas tor par integrated graphics mein approx 20–40% farq par sakta hai.</td></tr>
+<tr><td><b>Display type</b></td><td><b>TN</b> purana, rang kharab. <b>IPS</b> acha rang aur angle. <b>OLED</b> sab se behtareen rang aur black, mehnga. Design ke liye <b>100% sRGB</b> display best.</td></tr>
+<tr><td><b>Resolution / refresh rate</b></td><td>Full HD (1920×1080) minimum. 120Hz/144Hz gaming smooth. 4K display battery zyada khata hai.</td></tr>
+<tr><td><b>Battery (Wh)</b></td><td>Wh zyada = battery zyada dair. 40Wh chhoti, 56Wh medium, 86–99Wh bari. Used laptop mein <b>battery health 80%+</b> dekho.</td></tr>
+<tr><td><b>Charger wattage</b></td><td>Kam watt charger se heavy kaam mein laptop slow ya battery gir sakti hai. Original charger lazmi check karo.</td></tr>
+<tr><td><b>Motherboard / chipset</b></td><td>Sab parts ko jorne wala board. Chipset decide karta hai kitni RAM, kitni SSD aur konse ports milenge.</td></tr>
+<tr><td><b>PCIe lanes</b></td><td>Processor se parts tak ke raaste. Zyada lanes = zyada SSD/card ek saath full speed par.</td></tr>
+<tr><td><b>Wi-Fi generation</b></td><td>Wi-Fi 4 purana, Wi-Fi 5 acha, <b>Wi-Fi 6/6E</b> tez, <b>Wi-Fi 7</b> sab se naya (2024). Router bhi usi level ka ho to faida milta hai.</td></tr>
+<tr><td><b>Bluetooth</b></td><td>5.0+ acha hai — mouse, headphones ke liye.</td></tr>
+<tr><td><b>USB ports</b></td><td>USB 2.0 slow, USB 3.x tez, <b>USB-C / Thunderbolt / USB4</b> sab se tez — ek cable se display + charging + data.</td></tr>
+<tr><td><b>HDMI</b></td><td>TV/monitor lagane ke liye. HDMI 2.1 naye 4K 120Hz ke liye.</td></tr>
+<tr><td><b>Keyboard / trackpad</b></td><td>Roz ka kaam hai — ThinkPad/EliteBook/Latitude ka keyboard mashhoor acha hai. Backlit keyboard raat ko faida deta hai.</td></tr>
+<tr><td><b>Body material / weight</b></td><td>Aluminium/magnesium mazboot aur halka. Plastic sasta. 1.2–1.5kg halka, 2.5kg+ bhaari (gaming/workstation).</td></tr>
+<tr><td><b>Drivers / BIOS</b></td><td>Updated drivers se performance aur stability behtar hoti hai.</td></tr>
+<tr><td><b>Windows version</b></td><td>Windows 11 naye laptops ke liye. Purane processor par Windows 11 official support nahi — check karo.</td></tr>
+<tr><td><b>Background software</b></td><td>Zyada startup apps laptop slow karte hain. Saaf Windows tez chalta hai.</td></tr>
+</table></div>
+</section>
+
+<section id="desktop"><h2>13. Laptop vs Desktop — same naam, alag power</h2>
+<p>Ek hi naam ke parts laptop aur desktop mein <b>alag power</b> ke hote hain. Masalan <b>RTX 4060 desktop</b> version, <b>RTX 4060 laptop</b> version se tez hai, kyunke desktop mein zyada bijli aur cooling milti hai. Yehi baat processors par bhi laagu hai.</p>
+<div class="tbl"><table><tr><th>Cheez</th><th>Laptop</th><th>Desktop</th></tr>
+<tr><td>Performance (same price)</td><td>Kam</td><td><b>Zyada</b></td></tr>
+<tr><td>Le kar jana</td><td><b>Asaan, battery bhi</b></td><td>Nahi</td></tr>
+<tr><td>RAM upgrade</td><td>Kuch models mein</td><td><b>Asaan</b></td></tr>
+<tr><td>Storage upgrade</td><td>Aksar mumkin</td><td><b>Asaan, zyada slots</b></td></tr>
+<tr><td>Graphics card change</td><td>Nahi (chipka hota hai)</td><td><b>Asaan</b></td></tr>
+<tr><td>Processor change</td><td>Nahi</td><td>Aksar mumkin</td></tr>
+<tr><td>Cooling</td><td>Chhoti, garam jaldi</td><td><b>Bari, thanda</b></td></tr>
+<tr><td>Repair / parts Pakistan mein</td><td>Model par depend</td><td><b>Asaan aur sasta</b></td></tr>
+</table></div>
+</section>
+
+<section id="buying"><h2>14. Budget ke hisaab se buying guide (Pakistan)</h2>
+<div class="tbl"><table><tr><th>Budget</th><th>Kya milega (estimated)</th><th>Kis ke liye</th></tr>
+<tr><td>Rs 40,000 se kam</td><td>Used purana i5 6th–8th gen, 8GB, SSD</td><td>Sirf study/basic</td></tr>
+<tr><td><b>Rs 50,000 – 60,000</b></td><td>Used EliteBook/ThinkPad/Latitude, Ryzen 5 5500U/5650U ya i5 10th–11th gen, 16GB, 256–512GB SSD</td><td><b>Coding, CapCut, study — best value</b></td></tr>
+<tr><td>Rs 60,000 – 100,000</td><td>Naya Ryzen 5 / i5 12th gen+, ya used Precision/ZBook dedicated graphics</td><td>Editing, design</td></tr>
+<tr><td>Rs 100,000 – 150,000</td><td>Used GTX 1650 / RTX 3050 gaming, ya MacBook Air M1 used</td><td>Gaming + editing</td></tr>
+<tr><td>Rs 150,000 – 250,000</td><td>RTX 3050/4050/4060 gaming, MacBook Air M2/M3</td><td>Professional editing, gaming</td></tr>
+<tr><td>Rs 250,000+</td><td>RTX 4060/5060+, MacBook Pro M-series</td><td>Heavy professional kaam</td></tr>
+</table></div>
+<h3>Used laptop lete waqt red flags (khatray ki nishaniyan)</h3>
+<ul>
+<li><b>"4GB graphics card"</b> lekin asal mein integrated shared memory — naam aur dedicated memory check karo.</li>
+<li><b>Sirf "i7" naam</b> — generation purani ho sakti hai. Poora model number poochho.</li>
+<li><b>Display variants</b> — ek hi model mein HD (1366×768), Full HD TN aur Full HD IPS teeno aa sakte hain. Resolution check karo.</li>
+<li><b>Battery health</b> 80% se kam ho to price kam karwao ya doosra lo.</li>
+<li><b>SSD health</b> "Healthy" na ho to avoid karo.</li>
+<li><b>RAM single channel</b> (1×16) integrated graphics ko slow karta hai — 2×8 dual channel behtar.</li>
+<li><b>Charger original</b> aur sahi watt ka ho.</li>
+<li>Keyboard ke saare buttons, camera, speakers, Wi-Fi, ports, hinges physically check karo.</li>
+<li>Checking warranty lazmi lo, advance payment baghair confirmation ke na do.</li>
+</ul>
+<div class="good"><b>Apne kaam ke hisaab se:</b> Study/coding = Ryzen 5 / i5 nayi generation + 16GB + SSD. CapCut/reels = wohi laptop kaafi. Premiere Pro = dedicated graphics (GTX 1650+) behtar. Gaming = RTX series. Design = 100% sRGB IPS/OLED display. Local AI = RTX 4060 8GB ya zyada VRAM.</div>
+</section>
+
+<section id="future"><h2>15. Aane wali nayi cheezein (future)</h2>
+<p>Neeche <b>confirmed</b> aur <b>expected (umeed hai, confirm nahi)</b> alag alag likha hai — rumour ko fact nahi samajhna.</p>
+<div class="tbl"><table><tr><th>Cheez</th><th>Status</th><th>Detail</th></tr>
+<tr><td>Intel Core Ultra Series 3 (Panther Lake)</td><td><b>Confirmed — Jan 2026</b></td><td>Intel 18A technology, X9 388H 16 cores, Arc B390 graphics, 50 TOPS NPU.</td></tr>
+<tr><td>AMD Ryzen AI 400 (Gorgon Point)</td><td><b>Confirmed — Jan 2026</b></td><td>HX 475 tak, 12 cores, Radeon 890M, 60 TOPS NPU.</td></tr>
+<tr><td>NVIDIA RTX 50 laptop (5050–5090)</td><td><b>Confirmed — 2025</b></td><td>8GB se 24GB GDDR7 VRAM.</td></tr>
+<tr><td>LPDDR6 RAM</td><td><b>Standard published Jul 2025</b></td><td>Aane walay laptops/phones mein aayegi.</td></tr>
+<tr><td>Intel Nova Lake</td><td>Expected ~2027</td><td>Agli bari Intel generation expected hai — specs confirm nahi.</td></tr>
+<tr><td>AMD Zen 6</td><td>Expected ~2026–27</td><td>Ryzen ki agli generation expected hai — specs confirm nahi.</td></tr>
+<tr><td>DDR6 RAM</td><td>Standard abhi published nahi</td><td>Expected ~2028–29. Abhi DDR5 hi latest hai.</td></tr>
+<tr><td>PCIe 6.0 SSD</td><td>Expected</td><td>Gen 5 se dugni speed expected, aam user ke liye abhi zaroorat nahi.</td></tr>
+<tr><td>Wi-Fi 8</td><td>Expected ~2028</td><td>Abhi Wi-Fi 7 latest hai.</td></tr>
+<tr><td>AI laptops (NPU)</td><td><b>Chal raha hai</b></td><td>Har naye processor mein NPU aa raha hai — AI features laptop par hi chalenge, internet ke baghair.</td></tr>
+</table></div>
+</section>
+
+<section id="sources"><h2>16. Sources aur disclaimer</h2>
+<p>Ye guide <b>31 December 2026</b> tak ki maloomat par mabni hai. Processor generations, launch saal aur specifications Intel, AMD, NVIDIA aur Apple ki official maloomat se liye gaye hain. Prices Pakistan ki market listings (Hafeez Center Lahore aur online shops) ki bunyaad par <b>estimated / approximate</b> hain — asal price condition, warranty, sheher aur shop ke hisaab se badal sakti hai. Performance improvement percentages approximate ranges hain, har laptop ki asal speed us ki cooling, power limit aur condition par depend karti hai.</p>
+<p><b>Khareedne se pehle:</b> exact model, processor ka poora naam, RAM configuration, SSD health, battery health, display resolution aur charger lazmi confirm karo. Hardware check karne ke commands ke liye upar wali tab <b>"Hardware Check Commands"</b> kholo.</p>
+</section>
+</main>
+<script>
+function filterSections(q){q=q.toLowerCase().trim();document.querySelectorAll('main section').forEach(function(s){s.style.display=(!q||s.textContent.toLowerCase().indexOf(q)>-1)?'':'none';});}
+</script>
+</body></html>
