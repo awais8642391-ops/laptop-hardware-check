@@ -12,15 +12,28 @@ th,td{border:1px solid #334155;padding:8px 10px;text-align:left;vertical-align:t
 .good{background:#052e16;border:1px solid #166534;color:#bbf7d0;border-radius:14px;padding:14px;margin:12px 0}
 ul{padding-left:20px;color:#e2e8f0}.toc a{color:#93c5fd;text-decoration:none}.toc li{margin:5px 0}
 #search{width:100%;padding:14px;border-radius:12px;border:1px solid #334155;background:#020617;color:#f8fafc;font-size:16px;margin:14px 0 2px}
-small{color:#94a3b8}</style></head><body>
+small{color:#94a3b8}
+.toc ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.toc li{margin:0}
+.toc a{display:block;background:#0f172a;border:1px solid #334155;border-radius:12px;padding:14px 12px;color:#e2e8f0;font-weight:600;text-decoration:none;line-height:1.4}
+.toc a:active{background:#22c55e;color:#052e16}
+@media(max-width:560px){.toc ul{grid-template-columns:1fr}}
+.quick{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0 2px}
+.quick a{background:#22c55e;color:#052e16;font-weight:700;text-decoration:none;padding:10px 14px;border-radius:999px;font-size:15px}
+section{scroll-margin-top:76px}
+#topBtn{position:fixed;right:14px;bottom:14px;z-index:20;background:#22c55e;color:#052e16;font-weight:800;text-decoration:none;padding:12px 16px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+</style></head><body>
 <nav><a href="index.html">Hardware Check Commands</a><a class="active" href="guide.html">Laptop &amp; PC Guide</a></nav>
 <header><h1>Laptop &amp; Computer Guide</h1>
 <p>Complete knowledge — brands, processors, generations, RAM, storage, graphics cards, prices aur buying guide.<br>
 <small>Guide date: 31 December 2026. Prices Pakistan market ki <b>estimated / approximate</b> prices hain — condition, warranty aur shop ke hisaab se farq parta hai.</small></p>
 <input id="search" type="search" placeholder="Search karo… masalan: Ryzen, DDR5, Quadro, battery" oninput="filterSections(this.value)">
+<div class="quick">
+<a href="#ram">RAM</a><a href="#graphics">Graphics Card</a><a href="#brands">Brands / Models</a><a href="#intel">Intel</a><a href="#amd">AMD Ryzen</a><a href="#apple">Apple M1-M5</a><a href="#storage">Storage / SSD</a><a href="#suffix">U, H, HQ Series</a><a href="#buying">Prices / Buying</a><a href="#exclusive">Khaas Laptops</a>
+</div>
 </header><main>
 
-<section class="toc"><h2>Contents — Is guide mein kya kya hai</h2><ul>
+<section class="toc" id="contents"><h2>Buttons — Jis cheez ko dekhna hai, us button par tap karo</h2><p>Har button seedha usi section par le jayega. Masalan RAM dekhni hai to RAM wala button dabao.</p><ul>
 <li><a href="#basics">1. Pehle ye basic cheezein samjho (glossary)</a></li>
 <li><a href="#brands">2. Brands aur un ki series / models</a></li>
 <li><a href="#intel">3. Intel processors aur generations</a></li>
@@ -492,4 +505,4 @@ small{color:#94a3b8}</style></head><body>
 <script>
 function filterSections(q){q=q.toLowerCase().trim();document.querySelectorAll('main section').forEach(function(s){s.style.display=(!q||s.textContent.toLowerCase().indexOf(q)>-1)?'':'none';});}
 </script>
-</body></html>
+<a id="topBtn" href="#contents">↑ Upar / Buttons</a></body></html>
