@@ -1,41 +1,31 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Laptop Hardware Check Command</title>
-<style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#0f172a;color:#f8fafc}
-.card{width:min(900px,100%);background:#1e293b;border:1px solid #334155;border-radius:20px;padding:28px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
-h1{margin:0 0 12px;font-size:28px;text-align:center}.note{text-align:center;color:#cbd5e1;line-height:1.6;margin:0 0 20px}
-pre{white-space:pre-wrap;word-break:break-word;line-height:1.7;font-size:15px;background:#020617;border:1px solid #334155;border-radius:14px;padding:22px;overflow:auto}
-button{width:100%;margin-top:20px;border:0;border-radius:14px;padding:16px;font-size:20px;font-weight:700;background:#22c55e;color:#052e16;cursor:pointer}
-button:active{transform:scale(.99)}#status{min-height:28px;text-align:center;color:#86efac;margin-top:12px;font-size:17px}
-</style>
-</head>
-<body>
-<main class="card">
-<h1>Laptop Hardware Check</h1>
-<p class="note">PowerShell ko <b>Run as administrator</b> karke kholo, phir ye command paste karke Enter dabao.</p>
-<pre id="command">Get-CimInstance Win32_Processor | Select-Object Name, NumberOfCores, NumberOfLogicalProcessors, MaxClockSpeed
-Get-CimInstance Win32_ComputerSystem | Select-Object Manufacturer, Model, @{Name="RAM GB"; Expression={[math]::Round($_.TotalPhysicalMemory/1GB,1)}}
-Get-PhysicalDisk | Select-Object FriendlyName, MediaType, @{Name="Size GB"; Expression={[math]::Round($_.Size/1GB)}}, HealthStatus
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Laptop Hardware Check Commands</title>
+<style>*{box-sizing:border-box}body{margin:0;padding:24px 16px 48px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#0f172a;color:#f8fafc}header{max-width:920px;margin:0 auto 24px;text-align:center}h1{font-size:34px;margin:8px 0}header p{color:#cbd5e1;line-height:1.7}.wrap{max-width:920px;margin:auto;display:grid;gap:18px}.card{background:#1e293b;border:1px solid #334155;border-radius:18px;padding:22px;box-shadow:0 14px 36px rgba(0,0,0,.28)}h2{margin:0 0 8px;font-size:22px}.card p{color:#cbd5e1;line-height:1.6}pre{white-space:pre-wrap;word-break:break-word;line-height:1.65;font-size:14px;background:#020617;border:1px solid #334155;border-radius:12px;padding:18px;overflow:auto}button{width:100%;border:0;border-radius:12px;padding:14px;font-size:17px;font-weight:700;background:#22c55e;color:#052e16;cursor:pointer}button:active{transform:scale(.99)}.note{background:#422006;border:1px solid #92400e;color:#fde68a;border-radius:14px;padding:16px;line-height:1.7}</style></head>
+<body><header><h1>Laptop Hardware Check Commands</h1><p>Har command alag copy karke <b>PowerShell (Run as administrator)</b> mein paste karo aur Enter dabao. Kuch commands Command Prompt mein bhi chalti hain.</p><div class="note">Used laptop lete waqt battery, SSD, display, keyboard, touchpad, camera, speakers, Wi-Fi aur tamam ports physically bhi lazmi check karo.</div></header><main class="wrap"><section class="card"><h2>1. Complete Hardware Check</h2><p>Processor, RAM, SSD, graphics, display aur battery ek saath check karo.</p><pre id="cmd1">Get-CimInstance Win32_Processor | Select-Object Name, NumberOfCores, NumberOfLogicalProcessors, MaxClockSpeed
+Get-CimInstance Win32_ComputerSystem | Select-Object Manufacturer, Model, @{Name=&quot;RAM GB&quot;; Expression={[math]::Round($_.TotalPhysicalMemory/1GB,1)}}
+Get-PhysicalDisk | Select-Object FriendlyName, MediaType, @{Name=&quot;Size GB&quot;; Expression={[math]::Round($_.Size/1GB)}}, HealthStatus
 Get-CimInstance Win32_VideoController | Select-Object Name, CurrentHorizontalResolution, CurrentVerticalResolution
 Get-CimInstance Win32_Battery | Select-Object Name, EstimatedChargeRemaining, BatteryStatus
-powercfg /batteryreport /output "$env:USERPROFILE\Desktop\battery-report.html"</pre>
-<button id="copyBtn" type="button">Copy Command</button>
-<div id="status" aria-live="polite"></div>
+powercfg /batteryreport /output &quot;$env:USERPROFILE\Desktop\battery-report.html&quot;</pre><button type="button" onclick="copyCommand(1,this)">Copy Code</button></section>
+<section class="card"><h2>2. Laptop Model aur Serial Number</h2><p>Model, manufacturer aur serial number check karo. Serial number laptop ke sticker se match karna.</p><pre id="cmd2">Get-CimInstance Win32_ComputerSystem | Select-Object Manufacturer, Model
+Get-CimInstance Win32_BIOS | Select-Object SerialNumber, SMBIOSBIOSVersion, ReleaseDate</pre><button type="button" onclick="copyCommand(2,this)">Copy Code</button></section>
+<section class="card"><h2>3. Processor Details</h2><p>Processor ka naam, cores, threads aur speed check karo.</p><pre id="cmd3">Get-CimInstance Win32_Processor | Format-List Name, NumberOfCores, NumberOfLogicalProcessors, MaxClockSpeed, L2CacheSize, L3CacheSize</pre><button type="button" onclick="copyCommand(3,this)">Copy Code</button></section>
+<section class="card"><h2>4. RAM Details</h2><p>Total RAM, har slot ki RAM, speed aur manufacturer check karo.</p><pre id="cmd4">Get-CimInstance Win32_PhysicalMemory | Select-Object DeviceLocator, @{Name=&quot;Capacity GB&quot;; Expression={[math]::Round($_.Capacity/1GB)}}, Speed, Manufacturer, PartNumber</pre><button type="button" onclick="copyCommand(4,this)">Copy Code</button></section>
+<section class="card"><h2>5. SSD / Hard Disk Health</h2><p>SSD ya hard disk ka naam, size, type aur health status check karo.</p><pre id="cmd5">Get-PhysicalDisk | Select-Object FriendlyName, MediaType, BusType, @{Name=&quot;Size GB&quot;; Expression={[math]::Round($_.Size/1GB)}}, HealthStatus, OperationalStatus</pre><button type="button" onclick="copyCommand(5,this)">Copy Code</button></section>
+<section class="card"><h2>6. Storage Space</h2><p>Har drive mein total aur free space check karo.</p><pre id="cmd6">Get-PSDrive -PSProvider FileSystem | Select-Object Name, @{Name=&quot;Used GB&quot;; Expression={[math]::Round($_.Used/1GB,1)}}, @{Name=&quot;Free GB&quot;; Expression={[math]::Round($_.Free/1GB,1)}}</pre><button type="button" onclick="copyCommand(6,this)">Copy Code</button></section>
+<section class="card"><h2>7. Battery Report</h2><p>Battery ki detailed report Desktop par banao. Design Capacity aur Full Charge Capacity compare karna.</p><pre id="cmd7">powercfg /batteryreport /output &quot;$env:USERPROFILE\Desktop\battery-report.html&quot;
+Start-Process &quot;$env:USERPROFILE\Desktop\battery-report.html&quot;</pre><button type="button" onclick="copyCommand(7,this)">Copy Code</button></section>
+<section class="card"><h2>8. Graphics Card aur Display</h2><p>Graphics card, driver version aur display resolution check karo.</p><pre id="cmd8">Get-CimInstance Win32_VideoController | Format-List Name, DriverVersion, CurrentHorizontalResolution, CurrentVerticalResolution, CurrentRefreshRate</pre><button type="button" onclick="copyCommand(8,this)">Copy Code</button></section>
+<section class="card"><h2>9. Windows Version</h2><p>Windows edition, version aur build number check karo.</p><pre id="cmd9">Get-ComputerInfo | Select-Object WindowsProductName, WindowsVersion, OsBuildNumber, OsArchitecture</pre><button type="button" onclick="copyCommand(9,this)">Copy Code</button></section>
+<section class="card"><h2>10. Windows Activation</h2><p>Windows activated hai ya nahi, check karo.</p><pre id="cmd10">slmgr /xpr</pre><button type="button" onclick="copyCommand(10,this)">Copy Code</button></section>
+<section class="card"><h2>11. Wi-Fi Details</h2><p>Connected Wi-Fi, signal strength aur network speed check karo.</p><pre id="cmd11">netsh wlan show interfaces</pre><button type="button" onclick="copyCommand(11,this)">Copy Code</button></section>
+<section class="card"><h2>12. Internet Connection Test</h2><p>Internet connection aur response time check karo.</p><pre id="cmd12">ping 8.8.8.8</pre><button type="button" onclick="copyCommand(12,this)">Copy Code</button></section>
+<section class="card"><h2>13. Bluetooth aur Connected Devices</h2><p>Bluetooth aur doosre connected devices ki list dekho.</p><pre id="cmd13">Get-PnpDevice -PresentOnly | Where-Object {$_.Class -in &quot;Bluetooth&quot;,&quot;USB&quot;,&quot;Camera&quot;,&quot;AudioEndpoint&quot;,&quot;Net&quot;} | Select-Object Class, FriendlyName, Status</pre><button type="button" onclick="copyCommand(13,this)">Copy Code</button></section>
+<section class="card"><h2>14. Driver Problems</h2><p>Jin devices ke drivers mein problem hai, un ki list dekho.</p><pre id="cmd14">Get-PnpDevice -PresentOnly | Where-Object {$_.Status -ne &quot;OK&quot;} | Select-Object Class, FriendlyName, Status, Problem</pre><button type="button" onclick="copyCommand(14,this)">Copy Code</button></section>
+<section class="card"><h2>15. USB Devices</h2><p>Connected USB devices check karo.</p><pre id="cmd15">Get-PnpDevice -PresentOnly -Class USB | Select-Object FriendlyName, Status</pre><button type="button" onclick="copyCommand(15,this)">Copy Code</button></section>
+<section class="card"><h2>16. Camera aur Microphone Devices</h2><p>Camera aur audio devices system mein detect ho rahe hain ya nahi, check karo.</p><pre id="cmd16">Get-PnpDevice -PresentOnly | Where-Object {$_.Class -in &quot;Camera&quot;,&quot;Image&quot;,&quot;AudioEndpoint&quot;,&quot;MEDIA&quot;} | Select-Object Class, FriendlyName, Status</pre><button type="button" onclick="copyCommand(16,this)">Copy Code</button></section>
+<section class="card"><h2>17. System Uptime</h2><p>Laptop kitni der se on hai, check karo.</p><pre id="cmd17">Get-CimInstance Win32_OperatingSystem | Select-Object LastBootUpTime, @{Name=&quot;Uptime Hours&quot;; Expression={[math]::Round(((Get-Date)-$_.LastBootUpTime).TotalHours,1)}}</pre><button type="button" onclick="copyCommand(17,this)">Copy Code</button></section>
+<section class="card"><h2>18. Full System Information</h2><p>Windows ki complete system information ek file mein save karke kholo.</p><pre id="cmd18">msinfo32</pre><button type="button" onclick="copyCommand(18,this)">Copy Code</button></section>
+<section class="card"><h2>19. DirectX / Graphics Information</h2><p>Graphics, sound aur input devices ki detailed information kholo.</p><pre id="cmd19">dxdiag</pre><button type="button" onclick="copyCommand(19,this)">Copy Code</button></section>
+<section class="card"><h2>20. Device Manager</h2><p>Tamam hardware devices aur driver warnings dekhne ke liye Device Manager kholo.</p><pre id="cmd20">devmgmt.msc</pre><button type="button" onclick="copyCommand(20,this)">Copy Code</button></section>
 </main>
-<script>
-const btn=document.getElementById('copyBtn');
-const status=document.getElementById('status');
-btn.addEventListener('click',async()=>{
- const text=document.getElementById('command').innerText.trim();
- try{await navigator.clipboard.writeText(text);}
- catch(e){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();}
- btn.textContent='Copied ✓';status.textContent='Command copy ho gayi hai.';
- setTimeout(()=>{btn.textContent='Copy Command';status.textContent='';},2500);
-});
-</script>
-</body>
-</html>
+<script>async function copyCommand(id,btn){const text=document.getElementById('cmd'+id).innerText.trim();try{await navigator.clipboard.writeText(text)}catch(e){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove()}const old=btn.textContent;btn.textContent='Copied ✓';setTimeout(()=>btn.textContent=old,2200)}</script></body></html>
