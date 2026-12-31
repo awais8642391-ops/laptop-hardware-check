@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laptop Hardware Check Command</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#0f172a;color:#f8fafc}
+.card{width:min(900px,100%);background:#1e293b;border:1px solid #334155;border-radius:20px;padding:28px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+h1{margin:0 0 12px;font-size:28px;text-align:center}.note{text-align:center;color:#cbd5e1;line-height:1.6;margin:0 0 20px}
+pre{white-space:pre-wrap;word-break:break-word;line-height:1.7;font-size:15px;background:#020617;border:1px solid #334155;border-radius:14px;padding:22px;overflow:auto}
+button{width:100%;margin-top:20px;border:0;border-radius:14px;padding:16px;font-size:20px;font-weight:700;background:#22c55e;color:#052e16;cursor:pointer}
+button:active{transform:scale(.99)}#status{min-height:28px;text-align:center;color:#86efac;margin-top:12px;font-size:17px}
+</style>
+</head>
+<body>
+<main class="card">
+<h1>Laptop Hardware Check</h1>
+<p class="note">PowerShell ko <b>Run as administrator</b> karke kholo, phir ye command paste karke Enter dabao.</p>
+<pre id="command">Get-CimInstance Win32_Processor | Select-Object Name, NumberOfCores, NumberOfLogicalProcessors, MaxClockSpeed
+Get-CimInstance Win32_ComputerSystem | Select-Object Manufacturer, Model, @{Name="RAM GB"; Expression={[math]::Round($_.TotalPhysicalMemory/1GB,1)}}
+Get-PhysicalDisk | Select-Object FriendlyName, MediaType, @{Name="Size GB"; Expression={[math]::Round($_.Size/1GB)}}, HealthStatus
+Get-CimInstance Win32_VideoController | Select-Object Name, CurrentHorizontalResolution, CurrentVerticalResolution
+Get-CimInstance Win32_Battery | Select-Object Name, EstimatedChargeRemaining, BatteryStatus
+powercfg /batteryreport /output "$env:USERPROFILE\Desktop\battery-report.html"</pre>
+<button id="copyBtn" type="button">Copy Command</button>
+<div id="status" aria-live="polite"></div>
+</main>
+<script>
+const btn=document.getElementById('copyBtn');
+const status=document.getElementById('status');
+btn.addEventListener('click',async()=>{
+ const text=document.getElementById('command').innerText.trim();
+ try{await navigator.clipboard.writeText(text);}
+ catch(e){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();}
+ btn.textContent='Copied ✓';status.textContent='Command copy ho gayi hai.';
+ setTimeout(()=>{btn.textContent='Copy Command';status.textContent='';},2500);
+});
+</script>
+</body>
+</html>
